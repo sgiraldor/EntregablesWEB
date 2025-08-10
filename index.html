@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Juego de Dados</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 520px;
+        margin: 24px auto;
+      }
+      .vidas {
+        display: flex;
+        gap: 12px;
+        justify-content: space-between;
+        margin-bottom: 12px;
+      }
+      .card {
+        border: 1px solid #ccc;
+        padding: 12px;
+        border-radius: 8px;
+        width: 48%;
+      }
+      .grande {
+        font-size: 20px;
+        font-weight: bold;
+      }
+      button {
+        padding: 10px 14px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Duelo de Dados</h1>
+
+    <div class="vidas">
+      <div class="card">
+        <div>Jugador 1</div>
+        <div class="grande" id="vida1">1000</div>
+      </div>
+      <div class="card">
+        <div>Jugador 2</div>
+        <div class="grande" id="vida2">1000</div>
+      </div>
+    </div>
+
+    <p id="textoTurno"></p>
+    <p id="textoDado"></p>
+
+    <p>
+      <button id="botonlanzar">Lanzar dado</button>
+      <button id="botonreiniciar">Reiniciar</button>
+    </p>
+
+    <script src="juego.js"></script>
+  </body>
+</html>
