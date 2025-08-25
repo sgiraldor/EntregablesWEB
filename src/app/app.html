@@ -1,0 +1,20 @@
+<h1>Duelo de Dados (Angular)</h1>
+
+<div class="vidas">
+  <div class="card">
+    <div>Jugador 1</div>
+    <div class="grande">{{ vidaJugador1 }}</div>
+  </div>
+  <div class="card">
+    <div>Jugador 2</div>
+    <div class="grande">{{ vidaJugador2 }}</div>
+  </div>
+</div>
+
+<p>{{ 'Turno: ' + (turnoActual === 1 ? 'Jugador 1' : 'Jugador 2') }}</p>
+<p>{{ 'Último dado: ' + (ultimoDado !== null ? ultimoDado : '—') + ' (daño = dado × 100)' }}</p>
+
+<p>
+  <button (click)="lanzarDado()" [disabled]="botonDeshabilitado">Lanzar dado</button>
+  <button (click)="reiniciar()">Reiniciar</button>
+</p>
